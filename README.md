@@ -11,8 +11,15 @@ curl -LsSf https://astral.sh/uv/install.sh | sh
 uv sync
 ```
 
-## Run
+## Run python file
 
 ```bash
-uv run main.py
+uv run something.py
+```
+
+## Run Jupyter Notebook
+
+```bash
+cd notebooks
+uv run --with jupyter jupyter lab
 ```
