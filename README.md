@@ -23,3 +23,8 @@ uv run something.py
 cd notebooks
 uv run --with jupyter jupyter lab
 ```
+
+## Add package to UV
+```bash
+uv add numpy
+```
