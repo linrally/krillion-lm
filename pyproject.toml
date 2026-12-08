@@ -5,6 +5,8 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
+    "peft",
+    "sentencepiece",
     "accelerate>=1.16.0",
     "beautifulsoup4>=4.15.0",
     "requests>=2.34.2",
