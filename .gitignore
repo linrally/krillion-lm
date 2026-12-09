@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Local Colab transport snapshots and unfinished training runs
+/krillion-colab*.zip
+/runs/
