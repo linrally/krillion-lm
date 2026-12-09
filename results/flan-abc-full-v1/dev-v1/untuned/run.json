@@ -1,0 +1,50 @@
+{
+  "candidate": "flan-t5-base-untuned",
+  "split": "dev",
+  "target_tier": "Deep cut",
+  "n": 5,
+  "seed": 42,
+  "manifest_hash": "bc3e28995a9d933837bca0ad243b0b29e7bd34f6691f60adcd45901b0ca86150",
+  "metadata": {
+    "stage": "untuned",
+    "smoke_test": false,
+    "base_model": "google/flan-t5-base",
+    "base_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+    "adapter": null,
+    "checkpoint_hashes": {},
+    "code_provenance": {
+      "git_commit": null,
+      "code_status": null,
+      "files_on_disk_sha256": {
+        "notebooks/train_flan.ipynb": "f8641c82b4922c59aaf2de9c261852b14aed4a7a042eaadf751f99084bbeb331",
+        "pyproject.toml": "3a02c6466ad1d701fd1fbe8156020d9a29a454e8f4cb9b628fcd49cf7cd844b2",
+        "grader.py": "e8a01602bb260b0f0379931e82d62f7ed77710d0a1bc44cdcfc9c0b7cf5a4dad",
+        "evaluator.py": "3a1e20a3ee7409ab823c10fea50981053f38ebdd33aa52916fcc4d76ca9558f7",
+        "scraper.py": "7d34bba13b17afe46f7e803cbd810a101c22cafa65b165cf13c7d14dab38ed69",
+        "candidate.py": "a7072a082364a49d634d79231d68a15201785041c0a91023242d4c32906e0f1b",
+        "shared_experiments/__init__.py": "21d72d54922b3e8639547ce20b76f89cef086d59a0cab7dd3dd1852a2dba0bc5",
+        "shared_experiments/__main__.py": "fcd3877dabfe42c777208db7ee9ba2d5c2adda16dd65e9ba2632d10748aeb6ea"
+      }
+    },
+    "generation": {
+      "do_sample": true,
+      "temperature": 0.8,
+      "top_p": 0.95,
+      "max_new_tokens": 32
+    },
+    "versions": {
+      "torch": "2.14.1+cu130",
+      "transformers": "5.24.1",
+      "peft": "0.22.0",
+      "accelerate": "1.16.0",
+      "sentencepiece": "0.2.3",
+      "huggingface-hub": "1.33.0",
+      "python": "3.13.16"
+    },
+    "gpu": "Tesla T4"
+  },
+  "python": "3.13.16",
+  "hardware": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "complete": true,
+  "seconds": 15.721216507999998
+}

@@ -92,9 +92,12 @@ Git LFS is installed before staging/pushing. Leave Drive as backup after import.
 
 The completed `results/flan-abc-full-v1/` bundle is already imported and reloadable
 with the recorded Hugging Face base checkpoint. Its `import_manifest.json` lists
-source hashes and omitted files. It currently contains training losses only:
-generated-answer evaluation has not yet been imported. Loss is not validity or
-rarity; compare saved generated answers using the shared grader.
+source hashes and omitted files. Development predictions and strict-grader reports
+are imported under `results/flan-abc-full-v1/dev-v1/`, including `comparison.json`
+and an import manifest verifying checkpoint/dataset hashes and 98-question
+coverage for all four models. These are development results, not held-out test
+results. Loss is not validity or rarity; compare saved generated answers using
+the shared grader.
 
 ## Shared dataset and scoring
 

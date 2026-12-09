@@ -1,0 +1,36 @@
+{
+  "summary": {
+    "questions": 98,
+    "answers": 490,
+    "tier_counts": {
+      "No match": 390,
+      "Plankton": 51,
+      "Schooler": 30,
+      "Rare": 14,
+      "Deep cut": 5
+    },
+    "match_rate": 0.20408163265306123,
+    "mean_rarity": 0.35306122448979593,
+    "first_answer_match_rate": 0.22448979591836735,
+    "first_answer_rarity": 0.46938775510204084,
+    "oracle_best_of_n_rarity": 1.0612244897959184,
+    "unique_answer_rate": 0.9122448979591837
+  },
+  "grader": "Grader",
+  "settings": {
+    "use_fuzzy": false,
+    "fuzzy_cutoff": 0.9
+  },
+  "git_revision": "unavailable: fatal: not a git repository (or any of the parent directories): .git",
+  "git_status": "unavailable: fatal: not a git repository (or any of the parent directories): .git",
+  "scores": {
+    "Plankton": 1,
+    "Schooler": 2,
+    "Rare": 3,
+    "Deep cut": 4,
+    "One in a Krillion": 5,
+    "Too clever": 0,
+    "No match": 0
+  },
+  "predictions_hash": "39cbac93c8dc84c527ec6b7e3c58d759f5a5f47d7e122a9359a61317257ba6dc"
+}
