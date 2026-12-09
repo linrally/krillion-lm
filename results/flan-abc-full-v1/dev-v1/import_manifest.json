@@ -1,0 +1,103 @@
+{
+  "source_archive": "dev-v1.zip",
+  "archive_sha256": "cea6b8251c36de57e4f30671d53cdb82404b77f82eb44b6b672dd74a3e33c39e",
+  "split": "dev",
+  "questions_per_model": 98,
+  "answers_per_model": 490,
+  "verified": {
+    "archive_integrity": true,
+    "dataset_manifest": true,
+    "checkpoint_hashes": true,
+    "complete_question_coverage": true,
+    "prediction_and_grade_consistency": true,
+    "summary_consistency": true
+  },
+  "note": "Original predictions, run metadata, and grades preserved byte-for-byte. Strict answer-bank matching; these are development results, not held-out test results.",
+  "files": [
+    {
+      "path": "comparison.json",
+      "bytes": 1856,
+      "sha256": "80d84d89fba96ccb0ecea2ea96308cdea0cc2aa4dadf8cc4f5d9adcce9267e4a"
+    },
+    {
+      "path": "untuned/predictions.jsonl",
+      "bytes": 12290,
+      "sha256": "39cbac93c8dc84c527ec6b7e3c58d759f5a5f47d7e122a9359a61317257ba6dc"
+    },
+    {
+      "path": "untuned/run.json",
+      "bytes": 1845,
+      "sha256": "b6888daf6614015d9be5b69c114cd57be7b40ab64c87ea32646f16dd66a1de9d"
+    },
+    {
+      "path": "untuned/grades/summary.json",
+      "bytes": 1014,
+      "sha256": "a8c59f01cfc9829e2bb6ac963bacc2e4368515eb457c38745d1c5b6e48126780"
+    },
+    {
+      "path": "untuned/grades/results.json",
+      "bytes": 32738,
+      "sha256": "4b7e82326eec7a8b0ef9ef90a033015722c13549ee799669b7816e4f3752b4f9"
+    },
+    {
+      "path": "C/predictions.jsonl",
+      "bytes": 12736,
+      "sha256": "18248279174187ae047b8b038656f339da104f7093d828b7ceb618e41c2ba987"
+    },
+    {
+      "path": "C/run.json",
+      "bytes": 2178,
+      "sha256": "4e58995bce214019841f8e37ef40b89a6913e7d2adf22934e16e73c5ab85b81d"
+    },
+    {
+      "path": "C/grades/summary.json",
+      "bytes": 1011,
+      "sha256": "af4a2e7d5423cbf6b17a319391a86675931eced8ce228b9cdcfc5c67539409de"
+    },
+    {
+      "path": "C/grades/results.json",
+      "bytes": 33160,
+      "sha256": "ffce133a27e59a5079061ddd991bbe0f65cb137af07313cff2337ece8505712c"
+    },
+    {
+      "path": "B/predictions.jsonl",
+      "bytes": 12726,
+      "sha256": "f7484ab8330ce381f27a3d7520c625b1935fd99b54e3316fef38fe4cbca07b28"
+    },
+    {
+      "path": "B/run.json",
+      "bytes": 2177,
+      "sha256": "99398863f56612cfb9d2c2f73905ba45662327a23aeb9ab16941b4058d0a9ba6"
+    },
+    {
+      "path": "B/grades/summary.json",
+      "bytes": 1014,
+      "sha256": "14fdd5d3ded1cbd112e9015ef8bb682cfc6be6c86c10daa47eee51b822735edc"
+    },
+    {
+      "path": "B/grades/results.json",
+      "bytes": 33182,
+      "sha256": "7ad8a5cfaee5decafd6fc35a4502fd7be58911dda1a80ab53d18cb03717a3009"
+    },
+    {
+      "path": "A/predictions.jsonl",
+      "bytes": 12682,
+      "sha256": "44d78104b9766d3ac4c83b80634c8ccaf1432741fc4c10916152696f1fa705a8"
+    },
+    {
+      "path": "A/run.json",
+      "bytes": 2177,
+      "sha256": "8e8d61096ba30b6dd134044450554fa37d8e2c2d4a12014e76bdf012748086d9"
+    },
+    {
+      "path": "A/grades/summary.json",
+      "bytes": 1013,
+      "sha256": "49bdda2cf3befd1241fde77b93e4127eee5113cc8ac69854a69b42fd2e37958c"
+    },
+    {
+      "path": "A/grades/results.json",
+      "bytes": 33110,
+      "sha256": "ef7e25843ace6b5a7a350d0a07f96c091cfc6e4cfd051fbbba46b3e3530a2120"
+    }
+  ]
+}

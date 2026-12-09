@@ -1,0 +1,70 @@
+{
+  "untuned": {
+    "questions": 98,
+    "answers": 490,
+    "tier_counts": {
+      "No match": 390,
+      "Plankton": 51,
+      "Schooler": 30,
+      "Rare": 14,
+      "Deep cut": 5
+    },
+    "match_rate": 0.20408163265306123,
+    "mean_rarity": 0.35306122448979593,
+    "first_answer_match_rate": 0.22448979591836735,
+    "first_answer_rarity": 0.46938775510204084,
+    "oracle_best_of_n_rarity": 1.0612244897959184,
+    "unique_answer_rate": 0.9122448979591837
+  },
+  "A": {
+    "questions": 98,
+    "answers": 490,
+    "tier_counts": {
+      "No match": 412,
+      "Plankton": 38,
+      "Schooler": 18,
+      "Rare": 19,
+      "Deep cut": 3
+    },
+    "match_rate": 0.15918367346938775,
+    "mean_rarity": 0.29183673469387755,
+    "first_answer_match_rate": 0.15306122448979592,
+    "first_answer_rarity": 0.2653061224489796,
+    "oracle_best_of_n_rarity": 0.9591836734693877,
+    "unique_answer_rate": 0.9326530612244899
+  },
+  "B": {
+    "questions": 98,
+    "answers": 490,
+    "tier_counts": {
+      "No match": 464,
+      "Rare": 12,
+      "Schooler": 6,
+      "Plankton": 3,
+      "Deep cut": 5
+    },
+    "match_rate": 0.053061224489795916,
+    "mean_rarity": 0.14489795918367346,
+    "first_answer_match_rate": 0.061224489795918366,
+    "first_answer_rarity": 0.14285714285714285,
+    "oracle_best_of_n_rarity": 0.5510204081632653,
+    "unique_answer_rate": 0.9714285714285714
+  },
+  "C": {
+    "questions": 98,
+    "answers": 490,
+    "tier_counts": {
+      "No match": 414,
+      "Plankton": 35,
+      "Schooler": 17,
+      "Rare": 20,
+      "Deep cut": 4
+    },
+    "match_rate": 0.15510204081632653,
+    "mean_rarity": 0.29591836734693877,
+    "first_answer_match_rate": 0.1326530612244898,
+    "first_answer_rarity": 0.24489795918367346,
+    "oracle_best_of_n_rarity": 1.030612244897959,
+    "unique_answer_rate": 0.946938775510204
+  }
+}

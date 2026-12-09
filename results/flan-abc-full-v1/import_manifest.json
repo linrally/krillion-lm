@@ -1,0 +1,183 @@
+{
+  "source_archive": "flan-abc-full-v1-20261209T153500Z-1-001.zip",
+  "archive_sha256": "50cc3c6f1d58fb74194d0f9b08b1342cac08aef77e6dacd3a8f3a1f3d97d864e",
+  "purpose": "Canonical completed FLAN A/B/C adapters, tokenizers, and training records. Drive and the downloaded archive are backups.",
+  "generated_answer_evaluation_included": false,
+  "notes": [
+    "eval_loss is teacher-forced Deep cut development cross-entropy, not answer accuracy or rarity.",
+    "Original run configurations are preserved byte-for-byte; parent paths refer to the original Colab environment. Reload adapters using their current repo directories.",
+    "Each A/B/C directory contains its adapter and tokenizer. Load the shared base model from Hugging Face using base_model and base_revision in run_config.json.",
+    "Large adapter and tokenizer files are tracked with Git LFS; run git lfs pull after cloning.",
+    "Original training_args.bin and auto-generated model cards were excluded; run_config.json records the training configuration."
+  ],
+  "verified": {
+    "archive_integrity": true,
+    "local_dataset_hashes": true,
+    "shared_A_parent_hashes": true,
+    "equal_B_C_training_settings": true
+  },
+  "files": [
+    {
+      "path": "C/run_config.json",
+      "bytes": 2360,
+      "sha256": "9b5d98f3094913638c74db7c163ce5986b5772c1fe19d250b303e53539786d8b",
+      "imported": true
+    },
+    {
+      "path": "B/adapter_config.json",
+      "bytes": 1115,
+      "sha256": "81224951a66f0a75bfeba9c4969b8c41a7b835bb1ecb8375b6309423f2ee9b1b",
+      "imported": true
+    },
+    {
+      "path": "C/adapter_config.json",
+      "bytes": 1115,
+      "sha256": "81224951a66f0a75bfeba9c4969b8c41a7b835bb1ecb8375b6309423f2ee9b1b",
+      "imported": true
+    },
+    {
+      "path": "A/adapter_config.json",
+      "bytes": 1115,
+      "sha256": "81224951a66f0a75bfeba9c4969b8c41a7b835bb1ecb8375b6309423f2ee9b1b",
+      "imported": true
+    },
+    {
+      "path": "A/run_config.json",
+      "bytes": 1484,
+      "sha256": "67a82d3a3b23fc7720b943146816fc5d75299a217514dce9c77aa3f1158b1df5",
+      "imported": true
+    },
+    {
+      "path": "A/metrics.json",
+      "bytes": 36,
+      "sha256": "014e96efff37228a9debff296198374ec6c68492de705c47b73081d6851a696f",
+      "imported": true
+    },
+    {
+      "path": "B/run_config.json",
+      "bytes": 2364,
+      "sha256": "0586d9ba6058480905f52699c58a344c97ebbf9e51e1b080f630ab37aff27a5b",
+      "imported": true
+    },
+    {
+      "path": "C/loss_history.json",
+      "bytes": 1549,
+      "sha256": "14c070e1630a2c3770a1ce0707840ce66529b8497c3fc3006efeaa6415cf6bd1",
+      "imported": true
+    },
+    {
+      "path": "C/training_args.bin",
+      "bytes": 5457,
+      "sha256": "0ffe63f660c29f4bd84a318dcbe6d087c08b3e911d38449e407860b9ddc8ea35",
+      "imported": false
+    },
+    {
+      "path": "A/training_args.bin",
+      "bytes": 5457,
+      "sha256": "3e1a7e2ad879fed4b3683e62cb2b3e3d273abde2878db03929dd1397e60113b1",
+      "imported": false
+    },
+    {
+      "path": "B/loss_history.json",
+      "bytes": 1547,
+      "sha256": "e2a09c3c013164678fb0437b99c6b0319ec8bace1211e5d103840f2f5772cc91",
+      "imported": true
+    },
+    {
+      "path": "C/metrics.json",
+      "bytes": 36,
+      "sha256": "6982fa0c1331f9d5d2b099faa0582445059177641fc56929a66b1be3f3b523cb",
+      "imported": true
+    },
+    {
+      "path": "B/metrics.json",
+      "bytes": 36,
+      "sha256": "0344a4e1eea6b56a9429c59369a9cd53e1f75b7458e7764f1a13201f18d926f3",
+      "imported": true
+    },
+    {
+      "path": "B/training_args.bin",
+      "bytes": 5457,
+      "sha256": "6e7b2a13bd8b07210893970c70ef8aefa1f697e23800e3dd57e8713ec53a2105",
+      "imported": false
+    },
+    {
+      "path": "A/loss_history.json",
+      "bytes": 4149,
+      "sha256": "eecda432d19311bfff8534832ec44dadd2b6eb229969db8363e1781a4aa33d11",
+      "imported": true
+    },
+    {
+      "path": "A/adapter_model.safetensors",
+      "bytes": 7098016,
+      "sha256": "76eb07f64651a31023e6ffc5075946d986a607015cec2aeeeaf736c299ad3bec",
+      "imported": true
+    },
+    {
+      "path": "B/tokenizer_config.json",
+      "bytes": 2381,
+      "sha256": "3239e1d2715ab96d3eb84aa30a6cfa93e632155a28e4510165828315202e31ed",
+      "imported": true
+    },
+    {
+      "path": "A/tokenizer_config.json",
+      "bytes": 2381,
+      "sha256": "3239e1d2715ab96d3eb84aa30a6cfa93e632155a28e4510165828315202e31ed",
+      "imported": true
+    },
+    {
+      "path": "C/tokenizer_config.json",
+      "bytes": 2381,
+      "sha256": "3239e1d2715ab96d3eb84aa30a6cfa93e632155a28e4510165828315202e31ed",
+      "imported": true
+    },
+    {
+      "path": "B/README.md",
+      "bytes": 5162,
+      "sha256": "4a78f3f03832b5f080e5298ab663d80e425d87697317db473ed21edf2736e2ff",
+      "imported": false
+    },
+    {
+      "path": "A/README.md",
+      "bytes": 5162,
+      "sha256": "4a78f3f03832b5f080e5298ab663d80e425d87697317db473ed21edf2736e2ff",
+      "imported": false
+    },
+    {
+      "path": "C/adapter_model.safetensors",
+      "bytes": 7098016,
+      "sha256": "4e6e23aeda60082e1ebdb483a571e1c3ddf7cff036cc74b4d61b2800906a8549",
+      "imported": true
+    },
+    {
+      "path": "B/adapter_model.safetensors",
+      "bytes": 7098016,
+      "sha256": "90627db68a98d89d41938bb76a7c6dbd73654e332684ed26ee9ac2c0836e898e",
+      "imported": true
+    },
+    {
+      "path": "C/README.md",
+      "bytes": 5162,
+      "sha256": "4a78f3f03832b5f080e5298ab663d80e425d87697317db473ed21edf2736e2ff",
+      "imported": false
+    },
+    {
+      "path": "A/tokenizer.json",
+      "bytes": 2424166,
+      "sha256": "766ea82e29a4fb1e9b7e724816f1a6c38aec9c63cd79579a410831a705f294c1",
+      "imported": true
+    },
+    {
+      "path": "B/tokenizer.json",
+      "bytes": 2424166,
+      "sha256": "766ea82e29a4fb1e9b7e724816f1a6c38aec9c63cd79579a410831a705f294c1",
+      "imported": true
+    },
+    {
+      "path": "C/tokenizer.json",
+      "bytes": 2424166,
+      "sha256": "766ea82e29a4fb1e9b7e724816f1a6c38aec9c63cd79579a410831a705f294c1",
+      "imported": true
+    }
+  ]
+}

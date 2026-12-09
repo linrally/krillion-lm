@@ -1,0 +1,61 @@
+{
+  "stage": "A",
+  "complete": true,
+  "smoke_test": false,
+  "base_model": "google/flan-t5-base",
+  "base_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "manifest_hash": "bc3e28995a9d933837bca0ad243b0b29e7bd34f6691f60adcd45901b0ca86150",
+  "train_hash": "3b4c9d4c875875fcef540b75c6cecbee7bc60084443cb67c673e8d6b40b36688",
+  "dev_hash": "f1211424d7b40bee5e5e28dda7aba261cff641a752ff30bcdce760cb2a3c57ca",
+  "parent_adapter": null,
+  "parent_hashes": {},
+  "seed": 42,
+  "steps": 1000,
+  "batch_size": 4,
+  "gradient_accumulation": 4,
+  "effective_batch_size": 16,
+  "learning_rate": 0.0001,
+  "warmup_steps": 100,
+  "optimizer": "adamw_torch",
+  "scheduler": "linear",
+  "weight_decay": 0.0,
+  "max_grad_norm": 1.0,
+  "optimizer_reset": true,
+  "precision": "float32",
+  "lora": {
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "q",
+      "v"
+    ]
+  },
+  "max_input_tokens": 256,
+  "max_target_tokens": 64,
+  "train_examples": 23355,
+  "dev_examples": 930,
+  "limit_examples": null,
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "peft": "0.22.0",
+    "accelerate": "1.16.0",
+    "sentencepiece": "0.2.3",
+    "huggingface-hub": "1.33.0",
+    "python": "3.13.16"
+  },
+  "gpu": "Tesla T4",
+  "trainable_parameters": 1769472,
+  "truncation": {
+    "train": {
+      "inputs": 0,
+      "targets": 0
+    },
+    "dev": {
+      "inputs": 0,
+      "targets": 0
+    }
+  },
+  "seconds": 784.0748952260001
+}

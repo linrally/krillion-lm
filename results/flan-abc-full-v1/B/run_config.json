@@ -1,0 +1,71 @@
+{
+  "stage": "B",
+  "complete": true,
+  "smoke_test": false,
+  "base_model": "google/flan-t5-base",
+  "base_revision": "7bcac572ce56db69c1ea7c8af255c5d7c9672fc2",
+  "manifest_hash": "bc3e28995a9d933837bca0ad243b0b29e7bd34f6691f60adcd45901b0ca86150",
+  "train_hash": "3b4c9d4c875875fcef540b75c6cecbee7bc60084443cb67c673e8d6b40b36688",
+  "dev_hash": "f1211424d7b40bee5e5e28dda7aba261cff641a752ff30bcdce760cb2a3c57ca",
+  "parent_adapter": "/content/drive/MyDrive/krillion/flan-abc-full-v1/A",
+  "parent_hashes": {
+    "run_config.json": "67a82d3a3b23fc7720b943146816fc5d75299a217514dce9c77aa3f1158b1df5",
+    "README.md": "4a78f3f03832b5f080e5298ab663d80e425d87697317db473ed21edf2736e2ff",
+    "adapter_model.safetensors": "76eb07f64651a31023e6ffc5075946d986a607015cec2aeeeaf736c299ad3bec",
+    "adapter_config.json": "81224951a66f0a75bfeba9c4969b8c41a7b835bb1ecb8375b6309423f2ee9b1b",
+    "tokenizer_config.json": "3239e1d2715ab96d3eb84aa30a6cfa93e632155a28e4510165828315202e31ed",
+    "tokenizer.json": "766ea82e29a4fb1e9b7e724816f1a6c38aec9c63cd79579a410831a705f294c1",
+    "training_args.bin": "3e1a7e2ad879fed4b3683e62cb2b3e3d273abde2878db03929dd1397e60113b1",
+    "metrics.json": "014e96efff37228a9debff296198374ec6c68492de705c47b73081d6851a696f",
+    "loss_history.json": "eecda432d19311bfff8534832ec44dadd2b6eb229969db8363e1781a4aa33d11"
+  },
+  "seed": 42,
+  "steps": 300,
+  "batch_size": 4,
+  "gradient_accumulation": 4,
+  "effective_batch_size": 16,
+  "learning_rate": 0.0001,
+  "warmup_steps": 30,
+  "optimizer": "adamw_torch",
+  "scheduler": "linear",
+  "weight_decay": 0.0,
+  "max_grad_norm": 1.0,
+  "optimizer_reset": true,
+  "precision": "float32",
+  "lora": {
+    "r": 16,
+    "lora_alpha": 32,
+    "lora_dropout": 0.05,
+    "target_modules": [
+      "q",
+      "v"
+    ]
+  },
+  "max_input_tokens": 256,
+  "max_target_tokens": 64,
+  "train_examples": 6807,
+  "dev_examples": 930,
+  "limit_examples": null,
+  "versions": {
+    "torch": "2.14.1+cu130",
+    "transformers": "5.24.1",
+    "peft": "0.22.0",
+    "accelerate": "1.16.0",
+    "sentencepiece": "0.2.3",
+    "huggingface-hub": "1.33.0",
+    "python": "3.13.16"
+  },
+  "gpu": "Tesla T4",
+  "trainable_parameters": 1769472,
+  "truncation": {
+    "train": {
+      "inputs": 0,
+      "targets": 0
+    },
+    "dev": {
+      "inputs": 0,
+      "targets": 0
+    }
+  },
+  "seconds": 250.8933845859999
+}

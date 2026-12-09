@@ -1,0 +1,2354 @@
+[
+  {
+    "id": "2026-11-01/prompt-p1",
+    "answers": [
+      "Anita Humphrey",
+      "Andy Dante",
+      "Alexa",
+      "Alessandro Sánchez",
+      "Instagram"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-01/prompt-p2",
+    "answers": [
+      "Ayru",
+      "Chinese New Year",
+      "Aries",
+      "The Last of Summer",
+      "Christmas"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "Plankton"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "id": "2026-11-01/prompt-p3",
+    "answers": [
+      "Blues",
+      "E-CD",
+      "CD",
+      "Compose",
+      "E-disc"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "Plankton",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-01/prompt-p4",
+    "answers": [
+      "Axalina",
+      "Acacia",
+      "Bolivian cow",
+      "Aramén",
+      "Apes"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-01/prompt-p5",
+    "answers": [
+      "Hammer",
+      "Axis",
+      "Axon digging hammer",
+      "Axe",
+      "BASE drill"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-01/prompt-p6",
+    "answers": [
+      "Cornstar",
+      "Almond Chips",
+      "ABB",
+      "Almond Chips",
+      "Evo"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-01/prompt-p7",
+    "answers": [
+      "Irlande",
+      "Ivan",
+      "Angus",
+      "Ben",
+      "Anjan"
+    ],
+    "tiers": [
+      "No match",
+      "Schooler",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      2,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-02/prompt-p1",
+    "answers": [
+      "Blister",
+      "Anti-inflammatory agent",
+      "Bioactive substances",
+      "Aflux",
+      "Physiotherapy"
+    ],
+    "tiers": [
+      "Rare",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      3,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-02/prompt-p2",
+    "answers": [
+      "NBC News",
+      "CNBC",
+      "American Press Association",
+      "American Express",
+      "NBC News"
+    ],
+    "tiers": [
+      "Schooler",
+      "Schooler",
+      "Deep cut",
+      "No match",
+      "Schooler"
+    ],
+    "scores": [
+      2,
+      2,
+      4,
+      0,
+      2
+    ]
+  },
+  {
+    "id": "2026-11-02/prompt-p3",
+    "answers": [
+      "Boule",
+      "Air filter",
+      "Acorn",
+      "Bird's head",
+      "Arachnosphere"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "Rare",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      3,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-02/prompt-p4",
+    "answers": [
+      "Blue",
+      "O'Brien's",
+      "Blueberry",
+      "ACV",
+      "Beer"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-02/prompt-p5",
+    "answers": [
+      "Belarus",
+      "Canada",
+      "Hong Kong",
+      "Haiti",
+      "Hungary"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "Plankton",
+      "Plankton"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "2026-11-02/prompt-p6",
+    "answers": [
+      "A Monster in the Sky",
+      "Aladdin",
+      "Super Hero",
+      "The Last Day",
+      "The Golden Boy"
+    ],
+    "tiers": [
+      "No match",
+      "Rare",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      3,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-02/prompt-p7",
+    "answers": [
+      "American rock",
+      "Bike racing",
+      "Composition",
+      "Rhythmic music",
+      "Music"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-03/prompt-p1",
+    "answers": [
+      "The Family",
+      "The Big Bopper",
+      "\"Starship People\"",
+      "The Good Night",
+      "A & B"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-03/prompt-p2",
+    "answers": [
+      "Alien",
+      "Superman",
+      "Superman",
+      "Superman",
+      "Spider-Man"
+    ],
+    "tiers": [
+      "No match",
+      "Plankton",
+      "Plankton",
+      "Plankton",
+      "No match"
+    ],
+    "scores": [
+      0,
+      1,
+      1,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-03/prompt-p3",
+    "answers": [
+      "Aloe Vera",
+      "BeautyBox",
+      "Beauty Fair",
+      "Facial deodorant",
+      "Klout"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-03/prompt-p4",
+    "answers": [
+      "Abbot",
+      "Armadillo",
+      "Bender",
+      "Ace X",
+      "Pokémon"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-03/prompt-p5",
+    "answers": [
+      "Basketball",
+      "Basketball",
+      "Basketball",
+      "Soccer",
+      "Basketball"
+    ],
+    "tiers": [
+      "Plankton",
+      "Plankton",
+      "Plankton",
+      "Plankton",
+      "Plankton"
+    ],
+    "scores": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  {
+    "id": "2026-11-03/prompt-p6",
+    "answers": [
+      "Ankara",
+      "Ariel Egerton",
+      "Alastair Cook",
+      "Secretary of State",
+      "Eoin Priadi"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-03/prompt-p7",
+    "answers": [
+      "Container",
+      "Container",
+      "Container",
+      "Container",
+      "Container"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-04/prompt-p1",
+    "answers": [
+      "Gold",
+      "Mines",
+      "Streamwater",
+      "Gold",
+      "Carbide"
+    ],
+    "tiers": [
+      "Plankton",
+      "No match",
+      "No match",
+      "Plankton",
+      "No match"
+    ],
+    "scores": [
+      1,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-04/prompt-p2",
+    "answers": [
+      "Abracadabra",
+      "Dolphin",
+      "Acrobat",
+      "Argonian",
+      "Coral"
+    ],
+    "tiers": [
+      "No match",
+      "Plankton",
+      "No match",
+      "No match",
+      "Rare"
+    ],
+    "scores": [
+      0,
+      1,
+      0,
+      0,
+      3
+    ]
+  },
+  {
+    "id": "2026-11-04/prompt-p3",
+    "answers": [
+      "Blue flower",
+      "Blue-green algae",
+      "Catalina",
+      "Coral",
+      "Azufrica"
+    ],
+    "tiers": [
+      "No match",
+      "Rare",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      3,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-04/prompt-p4",
+    "answers": [
+      "Bacon",
+      "A pan",
+      "Chef's knife",
+      "Carafe",
+      "Analog"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "Rare",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      3,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-04/prompt-p5",
+    "answers": [
+      "The Manchurian Candidate",
+      "Space Ball",
+      "The Next Generation",
+      "Aliens",
+      "The Dark Side"
+    ],
+    "tiers": [
+      "Rare",
+      "No match",
+      "No match",
+      "Schooler",
+      "No match"
+    ],
+    "scores": [
+      3,
+      0,
+      0,
+      2,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-04/prompt-p6",
+    "answers": [
+      "Amboise",
+      "Alaska",
+      "Boston",
+      "Antwerp",
+      "Paris"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "Plankton"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "id": "2026-11-04/prompt-p7",
+    "answers": [
+      "Coffee",
+      "Baraa",
+      "Cheesecake",
+      "Doughnuts",
+      "Casserole"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-05/prompt-p1",
+    "answers": [
+      "Cattle",
+      "Ajax",
+      "African elephant",
+      "Ape",
+      "Elephant"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-05/prompt-p2",
+    "answers": [
+      "All That Jazz",
+      "Fever",
+      "Disney's The Incredible Shrike",
+      "Beauty and the Beast",
+      "\"Ashley\""
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "Schooler",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      2,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-05/prompt-p3",
+    "answers": [
+      "Milk shake",
+      "evo",
+      "Ada",
+      "Abbour",
+      "Milk"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-05/prompt-p4",
+    "answers": [
+      "Indonesia",
+      "Albania",
+      "Algeria",
+      "Australia",
+      "France"
+    ],
+    "tiers": [
+      "No match",
+      "Rare",
+      "Rare",
+      "No match",
+      "Plankton"
+    ],
+    "scores": [
+      0,
+      3,
+      3,
+      0,
+      1
+    ]
+  },
+  {
+    "id": "2026-11-05/prompt-p5",
+    "answers": [
+      "Aphrodite",
+      "Allah",
+      "Allah",
+      "Gonda",
+      "Aegean"
+    ],
+    "tiers": [
+      "Schooler",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      2,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-05/prompt-p6",
+    "answers": [
+      "Abaya dress",
+      "Awol",
+      "Shirt",
+      "Adress",
+      "AKA dress"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-05/prompt-p7",
+    "answers": [
+      "Felt balloon",
+      "Congee",
+      "Bombardier balloon",
+      "Balloon",
+      "Birthday balloon"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-06/prompt-p1",
+    "answers": [
+      "Acacia",
+      "Carrot",
+      "Avocado",
+      "Apple",
+      "Bacon"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-06/prompt-p2",
+    "answers": [
+      "Diffuse",
+      "Axes",
+      "Change the color of the skin",
+      "Clock",
+      "Acknowledgement"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "Rare",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      3,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-06/prompt-p3",
+    "answers": [
+      "Albania",
+      "Angola",
+      "Algeria",
+      "Brazil",
+      "Bangladesh"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-06/prompt-p4",
+    "answers": [
+      "Jumping",
+      "Ball",
+      "Axe",
+      "Jumping shot",
+      "adolescent ball"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-06/prompt-p5",
+    "answers": [
+      "Mushrooms",
+      "Almond oil",
+      "Acacia",
+      "Grain",
+      "Açan"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-06/prompt-p6",
+    "answers": [
+      "Accompanying",
+      "Acquired",
+      "Angry",
+      "Relaisance",
+      "Complaint"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "Plankton",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-06/prompt-p7",
+    "answers": [
+      "Car seat",
+      "Anxiety",
+      "Ironing board",
+      "A cap",
+      "Axe"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-07/prompt-p1",
+    "answers": [
+      "Cheese",
+      "Arancini",
+      "Boiling chicken",
+      "Catfish",
+      "Almond salad"
+    ],
+    "tiers": [
+      "No match",
+      "Rare",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      3,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-07/prompt-p2",
+    "answers": [
+      "X-Wing",
+      "Big Boy 2",
+      "Countdown",
+      "Big Red",
+      "Beware"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-07/prompt-p3",
+    "answers": [
+      "Brazil",
+      "Ghana",
+      "Tanzania",
+      "Turkey",
+      "Cambodia"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "Rare",
+      "Schooler",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      3,
+      2,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-07/prompt-p4",
+    "answers": [
+      "Free weights",
+      "Barbell exercise",
+      "Barbell curls",
+      "Relaxing",
+      "Swimming"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "Plankton"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "id": "2026-11-07/prompt-p5",
+    "answers": [
+      "The Greatest Hits",
+      "\"Baby Love\"",
+      "\"We Will Always Remember\"",
+      "The Best Of You",
+      "A Man vs. a Woman"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-07/prompt-p6",
+    "answers": [
+      "Red sauce",
+      "Sauce",
+      "Bacon sauce",
+      "Red sauce",
+      "Adige"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-07/prompt-p7",
+    "answers": [
+      "Expedia",
+      "Booked.com",
+      "Googling",
+      "Booking.com",
+      "BookMyStay"
+    ],
+    "tiers": [
+      "Plankton",
+      "No match",
+      "No match",
+      "Plankton",
+      "No match"
+    ],
+    "scores": [
+      1,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-08/prompt-p1",
+    "answers": [
+      "Home Improvement bill",
+      "AVOID",
+      "Avon",
+      "Overdue bills",
+      "ASS"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-08/prompt-p2",
+    "answers": [
+      "Cat",
+      "Catfish",
+      "Arachnid",
+      "Bear",
+      "Arachnid"
+    ],
+    "tiers": [
+      "No match",
+      "Rare",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      3,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-08/prompt-p3",
+    "answers": [
+      "African bird",
+      "Bird",
+      "Bored bird",
+      "Aranchine",
+      "Theraps"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-08/prompt-p4",
+    "answers": [
+      "Glendale Grand Canyon",
+      "Mount Everest",
+      "Great Pyramid of Giza",
+      "Aquila River",
+      "Archaeological Museum of Colorado"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "Schooler",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      2,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-08/prompt-p5",
+    "answers": [
+      "Armour",
+      "A-Squat",
+      "Dingwall",
+      "Armor",
+      "Minecraft"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-08/prompt-p6",
+    "answers": [
+      "Kitchen drawers",
+      "Air conditioning vent",
+      "Away",
+      "Desk",
+      "Cleaners"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-08/prompt-p7",
+    "answers": [
+      "Advertising banner",
+      "Advertising",
+      "Coir",
+      "Glue",
+      "Advertising"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-09/prompt-p1",
+    "answers": [
+      "A.C.C.E.",
+      "10 Things You Should Know About Your Home",
+      "A Beautiful World",
+      "The Big Bang Theory",
+      "DJ Spotlight"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-09/prompt-p2",
+    "answers": [
+      "Leland",
+      "Abbot",
+      "Dark Side",
+      "Dwarf",
+      "The Ring"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "Deep cut",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      4,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-09/prompt-p3",
+    "answers": [
+      "Thelium",
+      "The belly",
+      "Intestinal sac",
+      "The lungs",
+      "Abdominal area"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-09/prompt-p4",
+    "answers": [
+      "English",
+      "Albanian",
+      "Ghanaian",
+      "English",
+      "American English"
+    ],
+    "tiers": [
+      "Plankton",
+      "No match",
+      "No match",
+      "Plankton",
+      "No match"
+    ],
+    "scores": [
+      1,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-09/prompt-p5",
+    "answers": [
+      "Elephant",
+      "Arachnid",
+      "Cat",
+      "Eating lizard",
+      "Cow"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-09/prompt-p6",
+    "answers": [
+      "Aladdin",
+      "ATV",
+      "Big Bird",
+      "Lego",
+      "Cleo"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "Plankton",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-09/prompt-p7",
+    "answers": [
+      "Albania",
+      "Australia",
+      "Ecuador",
+      "Canada",
+      "Belgium"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-10/prompt-p1",
+    "answers": [
+      "The Simpsons",
+      "ABC",
+      "Cats on a Train",
+      "ABC",
+      "Cartoon Network"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-10/prompt-p2",
+    "answers": [
+      "Bharatiya Samad",
+      "Confederate Christian",
+      "Buddhism",
+      "Christian",
+      "Hinduism"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-10/prompt-p3",
+    "answers": [
+      "Liverpool",
+      "SK Rapids",
+      "Detroit Pistons",
+      "FC Barcelona",
+      "Manchester City"
+    ],
+    "tiers": [
+      "Schooler",
+      "No match",
+      "Schooler",
+      "No match",
+      "Rare"
+    ],
+    "scores": [
+      2,
+      0,
+      2,
+      0,
+      3
+    ]
+  },
+  {
+    "id": "2026-11-10/prompt-p4",
+    "answers": [
+      "Kde e",
+      "Japanese Super Mario Bros.",
+      "Katsui-doka",
+      "NaNo",
+      "Gory"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-10/prompt-p5",
+    "answers": [
+      "Red Velvet",
+      "Across the Bridge",
+      "B.I.A.",
+      "Yummy",
+      "\"My Little Pony\""
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-10/prompt-p6",
+    "answers": [
+      "Aboligo",
+      "Carnation",
+      "Aechinacea",
+      "Bald birch",
+      "Agioceae"
+    ],
+    "tiers": [
+      "No match",
+      "Schooler",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      2,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-10/prompt-p7",
+    "answers": [
+      "Ghana",
+      "Estonia",
+      "Ethiopia",
+      "Oman",
+      "Turkey"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-11/prompt-p1",
+    "answers": [
+      "Belgium",
+      "Afghanistan",
+      "Spain",
+      "Ethiopia",
+      "Ghana"
+    ],
+    "tiers": [
+      "Rare",
+      "No match",
+      "No match",
+      "No match",
+      "Rare"
+    ],
+    "scores": [
+      3,
+      0,
+      0,
+      0,
+      3
+    ]
+  },
+  {
+    "id": "2026-11-11/prompt-p2",
+    "answers": [
+      "B-cell respiration",
+      "Adenosine phosphate",
+      "Breathing",
+      "Affective",
+      "Body contracting"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "Plankton",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-11/prompt-p3",
+    "answers": [
+      "Tackle",
+      "tiger",
+      "Tiger",
+      "Tamarind",
+      "taas"
+    ],
+    "tiers": [
+      "No match",
+      "Plankton",
+      "Plankton",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      1,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-11/prompt-p4",
+    "answers": [
+      "A needle",
+      "A-line",
+      "Ayurvedic medicine",
+      "Air filter",
+      "Gun"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-11/prompt-p5",
+    "answers": [
+      "Big Fish",
+      "Alias",
+      "\"Have You Got a Date?\"",
+      "Anita",
+      "The King of Masks"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-11/prompt-p6",
+    "answers": [
+      "Mercury",
+      "Pluto",
+      "Asteroids",
+      "Astrotron",
+      "Mercury"
+    ],
+    "tiers": [
+      "Plankton",
+      "No match",
+      "No match",
+      "No match",
+      "Plankton"
+    ],
+    "scores": [
+      1,
+      0,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "id": "2026-11-11/prompt-p7",
+    "answers": [
+      "Kirby",
+      "Nintendo 64",
+      "Mario",
+      "Atari 8000",
+      "Nintendo GameCube"
+    ],
+    "tiers": [
+      "Plankton",
+      "No match",
+      "Plankton",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      1,
+      0,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-12/prompt-p1",
+    "answers": [
+      "Aerial balloon",
+      "Anemone",
+      "Bird",
+      "Clouds",
+      "aquifer"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-12/prompt-p2",
+    "answers": [
+      "Cream",
+      "Food",
+      "Caramel",
+      "Eggs",
+      "Corn"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "Plankton",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      1,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-12/prompt-p3",
+    "answers": [
+      "Croutons",
+      "Broccoli",
+      "Carrot",
+      "Broccoli",
+      "Arugula"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "Schooler",
+      "No match",
+      "Rare"
+    ],
+    "scores": [
+      0,
+      0,
+      2,
+      0,
+      3
+    ]
+  },
+  {
+    "id": "2026-11-12/prompt-p4",
+    "answers": [
+      "Chessball",
+      "Battleship",
+      "Battlegrounds",
+      "Battleground",
+      "Snack Tactics"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-12/prompt-p5",
+    "answers": [
+      "Bachata dance",
+      "Capri",
+      "Alessia",
+      "Ethereal dance",
+      "Affiki"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-12/prompt-p6",
+    "answers": [
+      "Injured tibia",
+      "Achilles tendon injury",
+      "Fall",
+      "Caps",
+      "Cancroped foot"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-12/prompt-p7",
+    "answers": [
+      "Cinnamon",
+      "Caramel chocolate",
+      "Coke",
+      "Aima",
+      "Chocolate"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-13/prompt-p1",
+    "answers": [
+      "Nintendo Switch",
+      "Battlegrounds",
+      "Battlefield 4",
+      "Game Boy Advance",
+      "Alcatraz"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "Rare",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      3,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-13/prompt-p2",
+    "answers": [
+      "Cayman Islands",
+      "Cuba",
+      "Albania",
+      "Spain",
+      "Spain"
+    ],
+    "tiers": [
+      "No match",
+      "Schooler",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      2,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-13/prompt-p3",
+    "answers": [
+      "Blood",
+      "Sodium",
+      "Alloy",
+      "Vitamin C",
+      "Oxygen"
+    ],
+    "tiers": [
+      "No match",
+      "Schooler",
+      "No match",
+      "No match",
+      "Plankton"
+    ],
+    "scores": [
+      0,
+      2,
+      0,
+      0,
+      1
+    ]
+  },
+  {
+    "id": "2026-11-13/prompt-p4",
+    "answers": [
+      "Bumblebee",
+      "Alpine boat",
+      "Camelback",
+      "Air conditioner",
+      "A-tube"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-13/prompt-p5",
+    "answers": [
+      "Robert Mitchum",
+      "James Spader",
+      "John Abraham",
+      "Jason Bateman",
+      "Iron Man"
+    ],
+    "tiers": [
+      "No match",
+      "Rare",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      3,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-13/prompt-p6",
+    "answers": [
+      "Into the Wild",
+      "American Girl",
+      "The Hunger Games",
+      "An Unexpected Journey",
+      "A New Beginning"
+    ],
+    "tiers": [
+      "Rare",
+      "Deep cut",
+      "Plankton",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      3,
+      4,
+      1,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-13/prompt-p7",
+    "answers": [
+      "Axis motion",
+      "Taping",
+      "Messages",
+      "Axis",
+      "Coal-dye"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-14/prompt-p1",
+    "answers": [
+      "Martin Freeman",
+      "Jeff Bezos",
+      "Anthony DeLay",
+      "Charles Manson",
+      "Robert Louis Biden"
+    ],
+    "tiers": [
+      "No match",
+      "Plankton",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-14/prompt-p2",
+    "answers": [
+      "Bat",
+      "Echinoderm",
+      "Arachnodon",
+      "mk",
+      "oloka"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-14/prompt-p3",
+    "answers": [
+      "Bird",
+      "Angola",
+      "Auropteryx",
+      "Acrobat",
+      "Arachnid"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-14/prompt-p4",
+    "answers": [
+      "Basketball",
+      "Basketball",
+      "Basketball",
+      "Basketball",
+      "Basketball"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-14/prompt-p5",
+    "answers": [
+      "Ankara",
+      "Bahamas",
+      "Ayama",
+      "Ayada",
+      "Barbados"
+    ],
+    "tiers": [
+      "No match",
+      "Schooler",
+      "No match",
+      "No match",
+      "Schooler"
+    ],
+    "scores": [
+      0,
+      2,
+      0,
+      0,
+      2
+    ]
+  },
+  {
+    "id": "2026-11-14/prompt-p6",
+    "answers": [
+      "Cat",
+      "Airship",
+      "Car",
+      "Aliens",
+      "A-line"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "No match",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "id": "2026-11-14/prompt-p7",
+    "answers": [
+      "Government of the United States",
+      "State Department",
+      "Army Intelligence",
+      "Budget Office",
+      "Commonwealth"
+    ],
+    "tiers": [
+      "No match",
+      "No match",
+      "Deep cut",
+      "No match",
+      "No match"
+    ],
+    "scores": [
+      0,
+      0,
+      4,
+      0,
+      0
+    ]
+  }
+]

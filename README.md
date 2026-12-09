@@ -1,122 +1,140 @@
 # krillion-lm
 
-## FLAN A/B/C LoRA training (Colab)
+The repo is the authoritative copy of the experiment. Colab provides the GPU;
+Google Drive is working storage and backup for new training runs.
 
-Select a Colab GPU runtime, clone this repository, and install dependencies with
-`pip install -e .` using a Python version supported by pyproject.toml. Materialize
-the Git LFS data before use. Use the existing processed v1 dataset, or prepare it
-once with `python -m shared_experiments prepare`. Mount Google Drive and put run
-outputs there so Colab disconnects do not delete completed adapters.
+## Project layout
 
-```bash
-python train_flan.py --stage A --output-dir /content/drive/MyDrive/krillion/flan-A
-python train_flan.py --stage B --parent-adapter /content/drive/MyDrive/krillion/flan-A --output-dir /content/drive/MyDrive/krillion/flan-B
-python train_flan.py --stage C --parent-adapter /content/drive/MyDrive/krillion/flan-A --output-dir /content/drive/MyDrive/krillion/flan-C
+| Location | Responsibility |
+|---|---|
+| `notebooks/train_flan.ipynb` | Single FLAN training implementation, settings, plots, reloads, and development evaluation |
+| `shared_experiments/` | Shared data preparation, prompts, prediction saving, and grading orchestration |
+| `data/` | Raw sources and frozen `processed/v1` splits, tracked with Git LFS |
+| `grader.py`, `evaluator.py` | Rally's original matching and evaluation code |
+| `results/<experiment>/` | Completed adapters, training records, predictions, and scores |
+| `tests/` | Local checks that require no GPU or model downloads |
+
+`notebooks/exploration.ipynb` and `notebooks/eval.ipynb` preserve the original
+exploration and preliminary FLAN baseline. Use `train_flan.ipynb` for the current
+A/B/C experiment. The duplicate `train_flan.py` CLI has been retired.
+
+## Use the completed experiment in Colab
+
+1. Select **Runtime ? Change runtime type ? T4 GPU**.
+2. Make a checkout of the intended repo revision available in the runtime. GitHub
+   notebook access does not automatically clone/authenticate terminal Git.
+3. Install Git LFS and run `git lfs pull` in the checkout. Both data and saved
+   adapters must be actual payloads, not small LFS pointer files.
+4. Open `notebooks/train_flan.ipynb` from the same revision and run its cells.
+   The notebook installs its Colab dependencies; each run records actual versions.
+5. Leave `MODE = "evaluate"` and `EXPERIMENT_NAME = "flan-abc-full-v1"` to use the
+   completed repo adapters. Training cells skip automatically; Drive is not needed.
+6. Set `RUN_DEVELOPMENT_EVALUATION = True` in the last evaluation cell when ready
+   to generate and score answers. Saved predictions and grading reports go under
+   `results/flan-abc-full-v1/dev-v1/`. Use a fresh evaluation name for a new run.
+
+The base FLAN model downloads from Hugging Face at the exact recorded revision.
+It is not stored in this repo. The notebook checks dataset hashes and imported
+artifact hashes before loading the completed adapters. It never automatically
+loads test answer references; freeze the protocol before final test evaluation.
+
+If cloning a private repo is inconvenient, an ignored `krillion-colab.zip` can
+transport a snapshot of the same checkout, including data and saved adapters.
+Upload it through Colab's runtime Files sidebar. The notebook can extract it from
+`/content/krillion-colab.zip`. Open/upload the notebook separately. ZIPs are not
+versioned project sources; rebuild them after code changes rather than reusing
+stale snapshots. Future runs record source-file hashes even without Git metadata.
+
+## Train a new experiment
+
+In the notebook choose `MODE = "smoke"` for a two-step check, or `MODE = "train"`
+for a full experiment. Choose a new experiment name. Full Colab runs save to
+`MyDrive/krillion/<experiment>/`; local runs use ignored `runs/`.
+
+| Stage | Starts from | Training examples | Full optimizer steps |
+|---|---|---|---:|
+| A | Untuned FLAN-T5-base | All tiers | 1,000 |
+| B | A's saved adapter | Deep cut only | 300 |
+| C | The same A adapter | All tiers | 300 |
+
+B/C independently reset optimizer/scheduler state and match additional training
+compute, not epochs. Default effective batch size is 16, learning rate is 1e-4,
+and LoRA uses rank 16, alpha 32, dropout 0.05 on q/v. All stages validate on the
+same Deep cut development examples. Final adapters are compared without early
+stopping. The notebook shows data passes, truncation, and loss plots.
+
+Completed stages save their adapters at the end. Existing output directories are
+never overwritten and interrupted training cannot resume. Save/commit code edits
+before training: future configs record the repo revision and source hashes, but
+browser-only notebook edits do not update the checkout's notebook file.
+
+## Bring completed runs back into the repo
+
+Copy the completed experiment directory from Drive to `results/<experiment>/`.
+Keep the following together in each `A/`, `B/`, and `C/` directory:
+
+```text
+adapter_model.safetensors
+adapter_config.json
+tokenizer.json
+tokenizer_config.json
+run_config.json
+metrics.json
+loss_history.json
 ```
 
-A trains all tiers for 1,000 optimizer steps. B/C independently load A and train
-300 more steps, with fresh optimizers: B uses Deep cut only; C uses all tiers.
-All runs validate on the same Deep cut development examples. Final adapters are
-compared, without early stopping or best-checkpoint selection. No test answers
-are used. LoRA targets q/v with rank 16, alpha 32, dropout .05. Effective batch
-size is 16; if memory is tight use `--batch-size 2 --gradient-accumulation 8`
-consistently for B/C. Output directories must be new; resume is not implemented.
+Also copy development prediction/grade directories and comparison summaries, if
+produced. Preserve original configs and hashes; old Drive paths describe their
+provenance and do not need rewriting. Exclude `training_args.bin`, caches, base
+FLAN weights, and redundant generated model cards. Commit small records normally;
+`.gitattributes` puts adapter weights and tokenizer payloads in Git LFS. Confirm
+Git LFS is installed before staging/pushing. Leave Drive as backup after import.
 
-For a GPU smoke test, run A with `--steps 2 --limit-examples 16`, then branch B/C
-from that smoke adapter with the same flags and separate output directories.
-Inspect that only LoRA parameters are trainable. Do not use smoke checkpoints
-in the final experiment. Full GPU training has to be verified in Colab.
+The completed `results/flan-abc-full-v1/` bundle is already imported and reloadable
+with the recorded Hugging Face base checkpoint. Its `import_manifest.json` lists
+source hashes and omitted files. Development predictions and strict-grader reports
+are imported under `results/flan-abc-full-v1/dev-v1/`, including `comparison.json`
+and an import manifest verifying checkpoint/dataset hashes and 98-question
+coverage for all four models. These are development results, not held-out test
+results. Loss is not validity or rarity; compare saved generated answers using
+the shared grader.
 
-Reload a saved run for your existing ExperimentCandidate adapter:
+## Shared dataset and scoring
 
-```python
-from transformers import AutoModelForSeq2SeqLM, AutoTokenizer
-from peft import PeftModel
-from shared_experiments import read
-from pathlib import Path
+Use the existing `data/processed/v1/` artifacts. If absent, prepare once with
+`python -m shared_experiments prepare`; preparation refuses to overwrite a version.
+Training uses sampled answers before November (756 questions). Development uses
+November 1?14 (98 questions); test uses November 15?30 (112 questions). Repeated
+normalized question text belongs only to the latest split. Related paraphrases
+can remain, and sampled answers appear alphabetically biased.
 
-run = Path('/content/drive/MyDrive/krillion/flan-A')
-config = read(run / 'run_config.json')
-base = AutoModelForSeq2SeqLM.from_pretrained(
-    config['base_model'], revision=config['base_revision'])
-model = PeftModel.from_pretrained(base, run).to('cuda').eval()
-tokenizer = AutoTokenizer.from_pretrained(run)
-```
+`load_examples("train")` and `load_examples("dev")` return question-plus-tier
+inputs and targets. Models implement `name` and `generate(request, n, seed)`;
+requests contain no reference answers. The notebook has the concrete FLAN adapter.
+`generate_predictions` saves outputs independently of `grade_predictions`, so
+Rally can regrade without regenerating answers.
 
-Use the shared request input_text and seed inside your generation adapter.
-Evaluate untuned/A/B/C with identical Deep cut prompts and decoding settings.
-Each run saves configuration, parent/dataset hashes, loss history, validation
-metrics, tokenizer and final adapter. No selector or candidate-pool code is added.
-
-## Shared experiments
-
-Run `python -m shared_experiments prepare` once to freeze `data/processed/v1`.
-Preparation refuses to overwrite existing data. Train uses sampled answers before
-November; dev uses November 1–14 (98 questions), test November 15–30 (112).
-Repeated normalized question text is assigned to the latest split. Related
-paraphrases can remain. Samples appear alphabetically biased; empty rarity tiers
-cannot supply targets. See the generated manifest and cleaning report.
-
-```python
-from shared_experiments import load_examples, generate_predictions, grade_predictions
-from grader import Grader
-
-train = load_examples('train')
-dev = load_examples('dev')
-# Train your model on input_text -> target_answer. Select settings on dev only.
-# candidate = YourAdapter(...)
-# path = generate_predictions(candidate, 'dev', 'runs/my-model-dev', metadata={
-#     'checkpoint': 'your checkpoint', 'status': 'tuned',
-#     'training': {}, 'generation': {}, 'software_versions': {}, 'hardware': '...'
-# })
-# grade_predictions(path, Grader(), output_dir='runs/my-model-dev/strict')
-```
-
-Adapters expose `name` and `generate(request, n, seed) -> list[str]`. Requests
-contain question, target_tier, input_text, date, prompt_id and id, never answer
-keys. Honor the supplied seed in your framework and return exactly n strings.
-Both owners use the shared prompt, Deep cut target and five answers (defaults).
-Save checkpoint, training/decoding settings, versions and compute in metadata.
-Model-specific training/tokenization remains the owner's responsibility.
-
-CLI: `python -m shared_experiments generate --candidate my_module:factory
---split dev --output runs/example` (enter on one line). The factory takes no
-arguments. Regrade with `python -m shared_experiments grade --predictions
-runs/example/predictions.jsonl --output runs/example/strict`; add `--fuzzy` for
-Rally's fuzzy grader. Output directories must be new. Failed generation retains
-partial predictions but cannot be scored. No automatic resume is provided.
-
-Scores are fixed from Plankton=1 to One in a Krillion=5. Too clever is recorded
+Scores use fixed Plankton=1 through One in a Krillion=5. Too clever is recorded
 as a listed match with rarity zero, a project convention rather than game rules.
-Best-of-five is an oracle metric. Freeze configurations before test evaluation;
-the preliminary notebook already inspected November data. Record all LLM use
-and teammate contributions in the required submission document.
+Best-of-five is an oracle metric. Match failures can reflect aliases or missing
+entries rather than factual invalidity. The preliminary notebook already examined
+November questions; this test split is held out from fine-tuning, not pristine.
 
-## Install UV (once)
+## Local checks and package management
 
-```bash
-curl -LsSf https://astral.sh/uv/install.sh | sh
-```
+Run `python -m unittest discover -s tests -v` for offline checks. GPU training and
+adapter reloads are exercised by the notebook smoke mode. The notebook's Colab
+setup uses the runtime's CUDA Torch; recorded package versions document each run.
 
-## Sync packages
+For the project's existing uv workflow:
+
 ```bash
 uv sync
-```
-
-## Run python file
-
-```bash
 uv run something.py
-```
-
-## Run Jupyter Notebook
-
-```bash
-cd notebooks
 uv run --with jupyter jupyter lab
-```
-
-## Add package to UV
-```bash
 uv add numpy
 ```
+
+Document teammate contributions and all LLM assistance in the required final
+submission. Include training configurations, metrics, and selected answer-error
+examples when presenting the experiment.
