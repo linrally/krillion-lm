@@ -1,5 +1,10 @@
+import json
+import re
 from collections import Counter
-from dataclasses import dataclass, field
+from dataclasses import asdict, dataclass, field
+from datetime import datetime
+from pathlib import Path
+
 from candidate import Candidate
 from grader import Grader
 from scraper import KrillionDive, KrillionQuestion
@@ -73,6 +78,35 @@ class EvalReport:
             "tier_counts": dict(Counter(a.tier for a in answers).most_common()),
         }
 
+    def save(self, directory: str | Path | None = None, candidate: Candidate | None = None, overwrite: bool = False) -> Path:
+        """Save the summary and every generation, by default to results/eval/<candidate name>/.
+
+        If that folder already exists, saves to <name>-2, <name>-3, ... instead (or replaces it with overwrite=True).
+
+        Writes summary.json (metrics, plus the candidate's settings such as model and prompt)
+        and generations.jsonl (one line per question with its answers, tiers and points).
+        """
+        if directory is None:
+            slug = re.sub(r"[^a-z0-9]+", "-", self.candidate.lower()).strip("-")
+            directory = RESULTS_DIR / slug
+        directory = Path(directory)
+        if not overwrite:
+            base, i = directory, 2
+            while directory.exists():
+                directory = base.with_name(f"{base.name}-{i}")
+                i += 1
+        directory.mkdir(parents=True, exist_ok=True)
+
+        summary = {"saved_at": datetime.now().isoformat(timespec="seconds"), **self.summary()}
+        if candidate is not None:
+            summary["candidate_settings"] = {k: v for k, v in vars(candidate).items() if _is_json(v)}
+        (directory / "summary.json").write_text(json.dumps(summary, indent=2, ensure_ascii=False) + "\n")
+        with (directory / "generations.jsonl").open("w") as f:
+            for result in self.results:
+                f.write(json.dumps(asdict(result), ensure_ascii=False) + "\n")
+        print(f"saved to {directory.resolve()}")
+        return directory
+
     def print_summary(self) -> None:
         for k, v in self.summary().items():
             if isinstance(v, float):
@@ -83,6 +117,17 @@ class EvalReport:
                     print(f"    {tier:28} {count}")
             else:
                 print(f"{k:32} {v}")
+
+
+RESULTS_DIR = Path(__file__).parent / "results" / "eval"
+
+
+def _is_json(value) -> bool:
+    try:
+        json.dumps(value)
+        return True
+    except TypeError:
+        return False
 
 
 class Evaluator:

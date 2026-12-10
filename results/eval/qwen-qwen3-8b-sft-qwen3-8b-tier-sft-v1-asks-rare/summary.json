@@ -1,0 +1,25 @@
+{
+  "saved_at": "2026-12-09T18:57:11",
+  "candidate": "Qwen/Qwen3-8B (sft qwen3-8b-tier-sft-v1, asks Rare)",
+  "questions": 210,
+  "answers": 210,
+  "match_rate": 0.680952380952381,
+  "mean_points": 26.928571428571427,
+  "mean_points_of_matches": 39.54545454545455,
+  "mean_best_points_per_question": 26.928571428571427,
+  "unique_answer_rate": 1.0,
+  "tier_counts": {
+    "No match": 67,
+    "Rare": 51,
+    "Schooler": 50,
+    "Plankton": 33,
+    "Deep cut": 9
+  },
+  "candidate_settings": {
+    "model_name": "Qwen/Qwen3-8B",
+    "tier": "Rare",
+    "adapter": "/adapters/qwen3-8b-tier-sft-v1",
+    "name": "Qwen/Qwen3-8B (sft qwen3-8b-tier-sft-v1, asks Rare)",
+    "max_new_tokens": 16
+  }
+}

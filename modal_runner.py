@@ -12,15 +12,19 @@ app = modal.App("krillion-candidates")
 image = (
     # Python must match the local version: Modal sends candidates defined in a notebook as pickled code
     modal.Image.debian_slim(python_version="3.13")
-    .uv_pip_install("torch", "transformers>=5.24.1", "accelerate", "requests", "beautifulsoup4")
-    .add_local_python_source("candidate", "scraper")
+    .uv_pip_install("torch", "transformers>=5.24.1", "accelerate", "peft", "requests", "beautifulsoup4")
+    .add_local_python_source("candidate", "models", "scraper")
 )
 
 # Model weights are downloaded once into this volume and reused by later runs
 hf_cache = modal.Volume.from_name("krillion-hf-cache", create_if_missing=True)
 
+# LoRA adapters trained on Modal (notebooks/sft.ipynb); candidates load them from /adapters/<run>
+ADAPTERS_DIR = "/adapters"
+adapters = modal.Volume.from_name("krillion-adapters", create_if_missing=True)
 
-@app.cls(image=image, gpu="L4", volumes={"/root/.cache/huggingface": hf_cache}, timeout=60 * 60, scaledown_window=5 * 60)
+
+@app.cls(image=image, gpu="L4", volumes={"/root/.cache/huggingface": hf_cache, ADAPTERS_DIR: adapters}, timeout=60 * 60, scaledown_window=5 * 60)
 class CandidateRunner:
     @modal.method()
     def generate_batch(self, candidate: Candidate, questions: list[KrillionQuestion], n: int) -> list[list[str]]:

@@ -1,0 +1,25 @@
+{
+  "saved_at": "2026-12-09T18:56:01",
+  "candidate": "Qwen/Qwen3-8B (base, asks Rare)",
+  "questions": 210,
+  "answers": 210,
+  "match_rate": 0.6142857142857143,
+  "mean_points": 27.547619047619047,
+  "mean_points_of_matches": 44.84496124031008,
+  "mean_best_points_per_question": 27.547619047619047,
+  "unique_answer_rate": 1.0,
+  "tier_counts": {
+    "No match": 81,
+    "Rare": 45,
+    "Schooler": 41,
+    "Plankton": 24,
+    "Deep cut": 19
+  },
+  "candidate_settings": {
+    "model_name": "Qwen/Qwen3-8B",
+    "tier": "Rare",
+    "adapter": null,
+    "name": "Qwen/Qwen3-8B (base, asks Rare)",
+    "max_new_tokens": 16
+  }
+}

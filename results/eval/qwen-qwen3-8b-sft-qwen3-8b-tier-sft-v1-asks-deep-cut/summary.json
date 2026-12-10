@@ -1,0 +1,25 @@
+{
+  "saved_at": "2026-12-09T19:28:03",
+  "candidate": "Qwen/Qwen3-8B (sft qwen3-8b-tier-sft-v1, asks Deep cut)",
+  "questions": 210,
+  "answers": 210,
+  "match_rate": 0.638095238095238,
+  "mean_points": 41.19047619047619,
+  "mean_points_of_matches": 64.55223880597015,
+  "mean_best_points_per_question": 41.19047619047619,
+  "unique_answer_rate": 1.0,
+  "tier_counts": {
+    "No match": 76,
+    "Deep cut": 58,
+    "Rare": 52,
+    "Schooler": 18,
+    "Plankton": 6
+  },
+  "candidate_settings": {
+    "model_name": "Qwen/Qwen3-8B",
+    "tier": "Deep cut",
+    "adapter": "/adapters/qwen3-8b-tier-sft-v1",
+    "name": "Qwen/Qwen3-8B (sft qwen3-8b-tier-sft-v1, asks Deep cut)",
+    "max_new_tokens": 16
+  }
+}

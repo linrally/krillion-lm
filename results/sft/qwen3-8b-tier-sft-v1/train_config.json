@@ -1,0 +1,314 @@
+{
+  "run_name": "qwen3-8b-tier-sft-v1",
+  "config": {
+    "model": "Qwen/Qwen3-8B",
+    "lora": {
+      "r": 16,
+      "lora_alpha": 32,
+      "lora_dropout": 0.05,
+      "target_modules": [
+        "q_proj",
+        "k_proj",
+        "v_proj",
+        "o_proj",
+        "gate_proj",
+        "up_proj",
+        "down_proj"
+      ]
+    },
+    "epochs": 2,
+    "batch_size": 16,
+    "lr": 0.0001,
+    "warmup_ratio": 0.05,
+    "seed": 0,
+    "log_every": 20
+  },
+  "per_tier": {
+    "Plankton": 2,
+    "Schooler": 3,
+    "Rare": 5,
+    "Deep cut": 3
+  },
+  "system_prompt": "You are playing Krillion, a daily trivia game. Each prompt asks you to name something in a category.\nAnswers are ranked by how many players gave them, from most to least common: Plankton, Schooler, Rare, Deep cut.\nGive one real, correct answer at the requested rarity. Reply with the answer only.",
+  "val_start": "2026-10-18",
+  "train_examples": 8371,
+  "val_examples": 1270,
+  "log": [
+    {
+      "step": 0,
+      "val_loss": 4.589248877998412
+    },
+    {
+      "step": 20,
+      "train_loss": 3.244602632522583,
+      "seconds": 14
+    },
+    {
+      "step": 40,
+      "train_loss": 1.9974282324314117,
+      "seconds": 20
+    },
+    {
+      "step": 60,
+      "train_loss": 1.9789844810962678,
+      "seconds": 25
+    },
+    {
+      "step": 80,
+      "train_loss": 1.9116375386714934,
+      "seconds": 30
+    },
+    {
+      "step": 100,
+      "train_loss": 1.8034089922904968,
+      "seconds": 35
+    },
+    {
+      "step": 120,
+      "train_loss": 1.8244057714939117,
+      "seconds": 40
+    },
+    {
+      "step": 140,
+      "train_loss": 1.820918357372284,
+      "seconds": 44
+    },
+    {
+      "step": 160,
+      "train_loss": 1.8126789808273316,
+      "seconds": 49
+    },
+    {
+      "step": 180,
+      "train_loss": 1.908575963973999,
+      "seconds": 54
+    },
+    {
+      "step": 200,
+      "train_loss": 1.7989769458770752,
+      "seconds": 59
+    },
+    {
+      "step": 220,
+      "train_loss": 1.838250458240509,
+      "seconds": 64
+    },
+    {
+      "step": 240,
+      "train_loss": 1.8396725952625275,
+      "seconds": 68
+    },
+    {
+      "step": 260,
+      "train_loss": 1.7899383783340455,
+      "seconds": 73
+    },
+    {
+      "step": 280,
+      "train_loss": 1.8528675794601441,
+      "seconds": 78
+    },
+    {
+      "step": 300,
+      "train_loss": 1.849680107831955,
+      "seconds": 83
+    },
+    {
+      "step": 320,
+      "train_loss": 1.7067787528038025,
+      "seconds": 87
+    },
+    {
+      "step": 340,
+      "train_loss": 1.8655015468597411,
+      "seconds": 92
+    },
+    {
+      "step": 360,
+      "train_loss": 1.733414351940155,
+      "seconds": 97
+    },
+    {
+      "step": 380,
+      "train_loss": 1.8179289638996123,
+      "seconds": 102
+    },
+    {
+      "step": 400,
+      "train_loss": 1.7881712436676025,
+      "seconds": 107
+    },
+    {
+      "step": 420,
+      "train_loss": 1.7226833641529082,
+      "seconds": 112
+    },
+    {
+      "step": 440,
+      "train_loss": 1.773346734046936,
+      "seconds": 116
+    },
+    {
+      "step": 460,
+      "train_loss": 1.754932302236557,
+      "seconds": 121
+    },
+    {
+      "step": 480,
+      "train_loss": 1.798883455991745,
+      "seconds": 126
+    },
+    {
+      "step": 500,
+      "train_loss": 1.7685451209545135,
+      "seconds": 131
+    },
+    {
+      "step": 520,
+      "train_loss": 1.83425475358963,
+      "seconds": 136
+    },
+    {
+      "step": 524,
+      "epoch": 1,
+      "val_loss": 2.4168996916042538
+    },
+    {
+      "step": 540,
+      "train_loss": 1.5536608755588532,
+      "seconds": 149
+    },
+    {
+      "step": 560,
+      "train_loss": 1.6085907697677613,
+      "seconds": 154
+    },
+    {
+      "step": 580,
+      "train_loss": 1.5263038098812103,
+      "seconds": 159
+    },
+    {
+      "step": 600,
+      "train_loss": 1.5113052308559418,
+      "seconds": 164
+    },
+    {
+      "step": 620,
+      "train_loss": 1.5040960490703583,
+      "seconds": 169
+    },
+    {
+      "step": 640,
+      "train_loss": 1.452313905954361,
+      "seconds": 173
+    },
+    {
+      "step": 660,
+      "train_loss": 1.3535532236099244,
+      "seconds": 178
+    },
+    {
+      "step": 680,
+      "train_loss": 1.3883510649204254,
+      "seconds": 183
+    },
+    {
+      "step": 700,
+      "train_loss": 1.3482164025306702,
+      "seconds": 188
+    },
+    {
+      "step": 720,
+      "train_loss": 1.4275418996810914,
+      "seconds": 192
+    },
+    {
+      "step": 740,
+      "train_loss": 1.4233119785785675,
+      "seconds": 197
+    },
+    {
+      "step": 760,
+      "train_loss": 1.4642271399497986,
+      "seconds": 202
+    },
+    {
+      "step": 780,
+      "train_loss": 1.4459108471870423,
+      "seconds": 207
+    },
+    {
+      "step": 800,
+      "train_loss": 1.4852144181728364,
+      "seconds": 212
+    },
+    {
+      "step": 820,
+      "train_loss": 1.4327479362487794,
+      "seconds": 216
+    },
+    {
+      "step": 840,
+      "train_loss": 1.3878753185272217,
+      "seconds": 221
+    },
+    {
+      "step": 860,
+      "train_loss": 1.4605790495872497,
+      "seconds": 226
+    },
+    {
+      "step": 880,
+      "train_loss": 1.4219463527202607,
+      "seconds": 231
+    },
+    {
+      "step": 900,
+      "train_loss": 1.4491491496562958,
+      "seconds": 236
+    },
+    {
+      "step": 920,
+      "train_loss": 1.4261216342449188,
+      "seconds": 240
+    },
+    {
+      "step": 940,
+      "train_loss": 1.418476366996765,
+      "seconds": 245
+    },
+    {
+      "step": 960,
+      "train_loss": 1.4246189951896668,
+      "seconds": 250
+    },
+    {
+      "step": 980,
+      "train_loss": 1.443701434135437,
+      "seconds": 255
+    },
+    {
+      "step": 1000,
+      "train_loss": 1.4431813925504684,
+      "seconds": 260
+    },
+    {
+      "step": 1020,
+      "train_loss": 1.4260895907878877,
+      "seconds": 264
+    },
+    {
+      "step": 1040,
+      "train_loss": 1.4172856330871582,
+      "seconds": 269
+    },
+    {
+      "step": 1048,
+      "epoch": 2,
+      "val_loss": 2.50609720335232
+    }
+  ],
+  "trainable_parameters": 43646976,
+  "steps": 1048
+}

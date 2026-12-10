@@ -42,8 +42,8 @@ def default_device() -> str:
 
 
 @cache
-def load_causal_lm(model_name: str, device: str | None = None):
-    """Load (once per process) a Hugging Face causal LM and its tokenizer."""
+def load_causal_lm(model_name: str, device: str | None = None, adapter: str | None = None):
+    """Load (once per process) a Hugging Face causal LM and its tokenizer, optionally with a LoRA adapter."""
     import torch
     from transformers import AutoModelForCausalLM, AutoTokenizer
 
@@ -52,5 +52,9 @@ def load_causal_lm(model_name: str, device: str | None = None):
     tokenizer = AutoTokenizer.from_pretrained(model_name)
     tokenizer.padding_side = "left"  # batched generation: prompts must end where generation starts
     model = AutoModelForCausalLM.from_pretrained(model_name, dtype=dtype).to(device)
+    if adapter is not None:
+        from peft import PeftModel
+
+        model = PeftModel.from_pretrained(model, adapter)
     model.eval()
     return tokenizer, model

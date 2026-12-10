@@ -1,0 +1,29 @@
+{
+  "saved_at": "2026-12-09T18:26:36",
+  "candidate": "Qwen/Qwen3-32B (krillion prompt)",
+  "questions": 210,
+  "answers": 210,
+  "match_rate": 0.7047619047619048,
+  "mean_points": 32.476190476190474,
+  "mean_points_of_matches": 46.08108108108108,
+  "mean_best_points_per_question": 32.476190476190474,
+  "unique_answer_rate": 1.0,
+  "tier_counts": {
+    "No match": 62,
+    "Rare": 58,
+    "Schooler": 47,
+    "Plankton": 23,
+    "Deep cut": 20
+  },
+  "candidate_settings": {
+    "model_name": "Qwen/Qwen3-32B",
+    "thinking": false,
+    "system_prompt": "You are playing Krillion, a daily trivia game. Each prompt asks you to name something in a category, such as \"Name a green fruit or vegetable\".\nScoring:\n- Your answer must be a real, correct member of the category. Wrong or made-up answers score nothing.\n- Correct answers score more the fewer other players gave the same one. The most common answers score 10 points; the rarest score up to 100.\n- The goal is the rarest answer that is still definitely correct. Obvious answers like \"apple\" or \"Christmas\" score lowest.\n\nGive a specific, real answer that most players would not think of, but that you are certain is correct.\nReply with the answer only:",
+    "template": "{question}",
+    "name": "Qwen/Qwen3-32B (krillion prompt)",
+    "generate_kwargs": {
+      "do_sample": false,
+      "max_new_tokens": 16
+    }
+  }
+}
