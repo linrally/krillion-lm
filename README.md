@@ -120,6 +120,48 @@ Best-of-five is an oracle metric. Match failures can reflect aliases or missing
 entries rather than factual invalidity. The preliminary notebook already examined
 November questions; this test split is held out from fine-tuning, not pristine.
 
+## Candidate ranker
+
+The ranker is a separate post-generation step; it does not change the FLAN
+generator or its saved prediction format. Prepare question-grouped examples from
+the training split, then fine-tune the two-head BERT cross-encoder:
+
+```bash
+python candidate_ranker.py prepare --output-dir runs/ranker-data-v1
+python candidate_ranker.py train --dataset-dir runs/ranker-data-v1 --output-dir runs/ranker-bert-v1
+python candidate_ranker.py evaluate \
+  --predictions results/flan-abc-full-v1/dev-v1/untuned/predictions.jsonl \
+  --model-dir runs/ranker-bert-v1 \
+  --output runs/ranker-bert-v1/untuned-dev.json
+```
+
+The prepared data uses known training answers as positive validity/tier labels.
+It also creates low-weight cross-question answer swaps as weak negatives; they
+can be valid by coincidence, so do not treat them as ground truth. Add reviewed
+training-only candidates as JSONL annotations with `question_id`, `question`,
+`answer`, and boolean `is_valid`; include `tier` for a valid answer when known.
+See `data/ranker_annotations.example.jsonl` for a two-row example.
+The builder rejects annotations from dev/test questions and keeps every
+question wholly in either train or validation.
+Training defaults to `--device auto`, which selects CUDA when available,
+otherwise Apple MPS when available; it errors instead of silently falling back
+to CPU if neither accelerator is available. Use `--device cpu` only when you
+explicitly want CPU execution, or `--device cuda` / `--device mps` to select an
+accelerator directly; evaluation accepts the same option. It prints
+train/validation loss and weighted validity/tier accuracy after each epoch.
+
+The baseline is an answer-bank reference: it puts listed, rarer answers first.
+It uses the evaluation answer bank and is therefore an oracle ceiling, not a
+deployable comparison. Compare the learned ranker to the saved first-answer
+order, and inspect its selected-answer match rate and project score alongside
+the answer-bank best-of-five oracle. Unmatched answers remain uncertain rather
+than proven invalid. The BERT head predicts validity separately from tier;
+its validity probability and expected normalized rarity are combined with a
+configurable validity weight (default 0.5). No validity threshold is applied.
+The initial sigmoid outputs are not calibrated probabilities; assess calibration
+on reviewed examples before relying on them as probabilities or choosing a
+validity threshold.
+
 ## Local checks and package management
 
 Run `python -m unittest discover -s tests -v` for offline checks. GPU training and
